@@ -4,10 +4,6 @@
 
 ShopSync es una aplicación de carrito de compras que utiliza arquitectura hexagonal para separar las preocupaciones de la lógica de negocio, infraestructura y adaptadores. La información de la sesión del carrito se guarda en el servidor y se refresca para el cliente.
 
-## Demo
-
-[![Ver Demo](https://img.youtube.com/vi/tOBf70z6a0U/0.jpg)](https://youtu.be/tOBf70z6a0U)
-
 ## Tecnologías Utilizadas
 
 - **Arquitectura Hexagonal**
